@@ -1,0 +1,95 @@
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software de Betty Variedades.csproj.AssemblyReference.cache
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software de Betty Variedades.csproj.SuggestedBindingRedirects.cache
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Form1.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Forminicio.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Properties.Resources.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software de Betty Variedades.csproj.GenerateResource.cache
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software de Betty Variedades.csproj.CoreCompileInputs.cache
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Software de Betty Variedades.exe.config
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Software de Betty Variedades.exe
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Software de Betty Variedades.pdb
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\EnvDTE.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\stdole.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software de Betty Variedades.csproj.CopyComplete
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software de Betty Variedades.exe
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software de Betty Variedades.pdb
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\Guna.UI.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Formproductos.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Formempleados.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Formclientes.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Formreportes.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Formusuarios.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Formfactura.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Reportegeneral.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Reporteempleados.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Reporteproductos.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.ReporteEmpleadoID.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.ReporteventasxEmpleados.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.FacturasxFecha.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.REproductosmasvendidos.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Reportedventas.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Reportefacturacion.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Reportedventasfactura.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.Formseleccioanrproductos.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.FormBuscarCliente.resources
+C:\Users\Derwin Santana\Desktop\Software de Betty Variedades\Software de Betty Variedades\obj\Debug\Software_de_Betty_Variedades.FormBuscarEmpleadoUsuario.resources

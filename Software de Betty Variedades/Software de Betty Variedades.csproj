@@ -1,0 +1,469 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{772FC107-D8A2-4589-9387-00EC0FEA70FA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Software_de_Betty_Variedades</RootNamespace>
+    <AssemblyName>Software de Betty Variedades</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI">
+      <HintPath>..\..\Guna.UI-Framework-Lib-master\Guna.UI-Framework-Lib-master\Guna.UI WinForms\.net 4.0\Guna.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.140.340.80\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.140.340.80\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.140.340.80\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.140.340.80\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.140.340.80\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SqlClient, Version=4.6.1.6, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SqlClient.4.8.6\lib\net461\System.Data.SqlClient.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Betty_VariedadesOficialDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Betty_VariedadesOficialDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Betty_VariedadesOficialDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Betty_VariedadesOficialDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Betty_VariedadesOficialDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Betty_VariedadesOficialDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Cliente.cs" />
+    <Compile Include="DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet5.cs">
+      <DependentUpon>DataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FacturasxFecha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FacturasxFecha.Designer.cs">
+      <DependentUpon>FacturasxFecha.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBuscarCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBuscarCliente.Designer.cs">
+      <DependentUpon>FormBuscarCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBuscarEmpleadoUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBuscarEmpleadoUsuario.Designer.cs">
+      <DependentUpon>FormBuscarEmpleadoUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formclientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formclientes.Designer.cs">
+      <DependentUpon>Formclientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formempleados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formempleados.Designer.cs">
+      <DependentUpon>Formempleados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formfactura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formfactura.Designer.cs">
+      <DependentUpon>Formfactura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forminicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forminicio.Designer.cs">
+      <DependentUpon>Forminicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formproductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formproductos.Designer.cs">
+      <DependentUpon>Formproductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formreportes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formreportes.Designer.cs">
+      <DependentUpon>Formreportes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formseleccioanrproductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formseleccioanrproductos.Designer.cs">
+      <DependentUpon>Formseleccioanrproductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formusuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formusuarios.Designer.cs">
+      <DependentUpon>Formusuarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GestorAcceso.cs" />
+    <Compile Include="GestorUsuarios.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reportedventas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportedventas.Designer.cs">
+      <DependentUpon>Reportedventas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportedventasfactura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportedventasfactura.Designer.cs">
+      <DependentUpon>Reportedventasfactura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteEmpleadoID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteEmpleadoID.Designer.cs">
+      <DependentUpon>ReporteEmpleadoID.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporteempleados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporteempleados.Designer.cs">
+      <DependentUpon>Reporteempleados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportefacturacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportefacturacion.Designer.cs">
+      <DependentUpon>Reportefacturacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportegeneral.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportegeneral.Designer.cs">
+      <DependentUpon>Reportegeneral.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reporteproductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporteproductos.Designer.cs">
+      <DependentUpon>Reporteproductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteventasxEmpleados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteventasxEmpleados.Designer.cs">
+      <DependentUpon>ReporteventasxEmpleados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REproductosmasvendidos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REproductosmasvendidos.Designer.cs">
+      <DependentUpon>REproductosmasvendidos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sesion.cs" />
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <Compile Include="textBox14.cs" />
+    <Compile Include="ValidacionModulo.cs" />
+    <EmbeddedResource Include="FacturasxFecha.resx">
+      <DependentUpon>FacturasxFecha.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBuscarCliente.resx">
+      <DependentUpon>FormBuscarCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBuscarEmpleadoUsuario.resx">
+      <DependentUpon>FormBuscarEmpleadoUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formclientes.resx">
+      <DependentUpon>Formclientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formempleados.resx">
+      <DependentUpon>Formempleados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formfactura.resx">
+      <DependentUpon>Formfactura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forminicio.resx">
+      <DependentUpon>Forminicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formproductos.resx">
+      <DependentUpon>Formproductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formreportes.resx">
+      <DependentUpon>Formreportes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formseleccioanrproductos.resx">
+      <DependentUpon>Formseleccioanrproductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formusuarios.resx">
+      <DependentUpon>Formusuarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Report1.rdlc" />
+    <EmbeddedResource Include="Report10.rdlc" />
+    <EmbeddedResource Include="Report2.rdlc" />
+    <EmbeddedResource Include="Report3.rdlc" />
+    <EmbeddedResource Include="Report4.rdlc" />
+    <EmbeddedResource Include="Report5.rdlc" />
+    <EmbeddedResource Include="Report6.rdlc" />
+    <EmbeddedResource Include="Report7.rdlc" />
+    <EmbeddedResource Include="Report8.rdlc" />
+    <EmbeddedResource Include="Report9.rdlc" />
+    <EmbeddedResource Include="Reportedventas.resx">
+      <DependentUpon>Reportedventas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportedventasfactura.resx">
+      <DependentUpon>Reportedventasfactura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteEmpleadoID.resx">
+      <DependentUpon>ReporteEmpleadoID.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporteempleados.resx">
+      <DependentUpon>Reporteempleados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportefacturacion.resx">
+      <DependentUpon>Reportefacturacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportegeneral.resx">
+      <DependentUpon>Reportegeneral.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporteproductos.resx">
+      <DependentUpon>Reporteproductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteventasxEmpleados.resx">
+      <DependentUpon>ReporteventasxEmpleados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REproductosmasvendidos.resx">
+      <DependentUpon>REproductosmasvendidos.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Betty_VariedadesOficialDataSet.xsc">
+      <DependentUpon>Betty_VariedadesOficialDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Betty_VariedadesOficialDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Betty_VariedadesOficialDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Betty_VariedadesOficialDataSet.xss">
+      <DependentUpon>Betty_VariedadesOficialDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Betty_VariedadesOficialDataSet1.xsc">
+      <DependentUpon>Betty_VariedadesOficialDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Betty_VariedadesOficialDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Betty_VariedadesOficialDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Betty_VariedadesOficialDataSet1.xss">
+      <DependentUpon>Betty_VariedadesOficialDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Betty_VariedadesOficialDataSet2.xsc">
+      <DependentUpon>Betty_VariedadesOficialDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Betty_VariedadesOficialDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Betty_VariedadesOficialDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Betty_VariedadesOficialDataSet2.xss">
+      <DependentUpon>Betty_VariedadesOficialDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsc">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet2.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet2.xss">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet3.xsc">
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet3.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet3.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet3.xss">
+      <DependentUpon>DataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet4.xsc">
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet4.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet4.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet4.xss">
+      <DependentUpon>DataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet5.xsc">
+      <DependentUpon>DataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet5.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet5.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet5.xss">
+      <DependentUpon>DataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet6.xsc">
+      <DependentUpon>DataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet6.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet6.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet6.xss">
+      <DependentUpon>DataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
